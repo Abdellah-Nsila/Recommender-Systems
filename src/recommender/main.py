@@ -1,14 +1,12 @@
 import sys
-from recommender.config import load_settings
-from recommender.data import table
 
-def main() :
-    print("Hello World")
-    settings = load_settings()
-    print(settings.data_dir)
-    print(settings.port)
-    table()
-    
+from recommender.data import load_movies
 
-if __name__ == "__main__" :
+
+def main():
+    d = load_movies()
+    print(d)
+
+
+if __name__ == "__main__":
     sys.exit(main())
