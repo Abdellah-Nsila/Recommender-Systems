@@ -1,15 +1,16 @@
+"""Data validation and cleaning pipeline for the movies dataset. The goal is to ensure that the data is in a consistent and usable format for downstream tasks, such as machine learning or analysis.
+- Right input format
+- Non Empty input
+- Remove duplicates
+- Right data types
+- Reset index
+"""
+
 import ast
 
 import pandas as pd
 
 from recommender.config import load_settings
-
-# Data validation and cleaning pipeline for the movies dataset. The goal is to ensure that the data is in a consistent and usable format for downstream tasks, such as machine learning or analysis.
-# Right input format
-# Non Empty input
-# Remove duplicates
-# Right data types
-# Reset index
 
 COLUMNS = [
     "id",
